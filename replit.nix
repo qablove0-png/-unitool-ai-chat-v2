@@ -1,5 +1,7 @@
 {pkgs}: {
   deps = [
+    pkgs.systemd
+    pkgs.mesa
     pkgs.fontconfig
     pkgs.dbus
     pkgs.expat
