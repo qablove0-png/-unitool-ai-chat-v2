@@ -1,0 +1,19 @@
+{
+  "name": "@workspace/unitool-ai-chat",
+  "version": "1.0.0",
+  "description": "Unitool.ai automation and chat dashboard",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.9.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2",
+    "playwright": "^1.59.1",
+    "uuid": "^13.0.0",
+    "ws": "^8.20.0"
+  }
+}

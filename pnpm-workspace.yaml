@@ -69,8 +69,10 @@ autoInstallPeers: false
 
 onlyBuiltDependencies:
   - '@swc/core'
+  - better-sqlite3
   - esbuild
   - msw
+  - playwright
   - unrs-resolver
 
 overrides:
