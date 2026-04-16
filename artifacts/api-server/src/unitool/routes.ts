@@ -91,5 +91,9 @@ export function createUnitoolRouter(broadcast: (data: object) => void) {
     });
   });
 
+  router.get("/api/healthz", (_req: Request, res: Response) => {
+    res.json({ status: "ok" });
+  });
+
   return router;
 }
